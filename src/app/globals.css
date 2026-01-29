@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Manrope:wght@200..800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Kingdom Colors */
+    --kingdom-teal: #1D546D;
+    --kingdom-sage: #5F9598;
+    --kingdom-cream: #F3F4F4;
+    
+    /* Theme colors mapped to Kingdom palette */
+    --background: 0 0% 95.3%;
+    --foreground: 197 58% 27%;
+    --card: 0 0% 100%;
+    --card-foreground: 197 58% 27%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 197 58% 27%;
+    --primary: 197 58% 27%;
+    --primary-foreground: 0 0% 95.3%;
+    --secondary: 175 24% 48%;
+    --secondary-foreground: 0 0% 95.3%;
+    --muted: 0 0% 90%;
+    --muted-foreground: 197 30% 45%;
+    --accent: 175 24% 48%;
+    --accent-foreground: 0 0% 95.3%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 175 15% 80%;
+    --input: 175 15% 80%;
+    --ring: 197 58% 27%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 197 58% 10%;
+    --foreground: 0 0% 95.3%;
+    --card: 197 50% 15%;
+    --card-foreground: 0 0% 95.3%;
+    --popover: 197 50% 15%;
+    --popover-foreground: 0 0% 95.3%;
+    --primary: 0 0% 95.3%;
+    --primary-foreground: 197 58% 27%;
+    --secondary: 175 24% 35%;
+    --secondary-foreground: 0 0% 95.3%;
+    --muted: 197 40% 20%;
+    --muted-foreground: 175 15% 65%;
+    --accent: 175 24% 35%;
+    --accent-foreground: 0 0% 95.3%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 197 30% 25%;
+    --input: 197 30% 25%;
+    --ring: 175 24% 48%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Manrope', sans-serif;
+    cursor: none;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Fraunces', serif;
+    font-weight: 700;
+  }
+  
+  .font-display {
+    font-family: 'Fraunces', serif;
+  }
+  
+  .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  /* Custom cursor styles */
+  * {
+    cursor: none !important;
+  }
+}
